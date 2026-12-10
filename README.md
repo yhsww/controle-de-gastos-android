@@ -3,7 +3,7 @@
 App Android simples para registrar gastos e ver quanto foi gasto no mês, por categoria.
 Feito com **Kotlin + Jetpack Compose + Room**, em arquitetura **MVVM**, e desenvolvido com **SDD (Spec-Driven Development)** na IDE Kiro.
 
-![CI](../../actions/workflows/android.yml/badge.svg)
+[![Android CI](https://github.com/yhsww/controle-de-gastos-android/actions/workflows/android.yml/badge.svg)](https://github.com/yhsww/controle-de-gastos-android/actions/workflows/android.yml)
 
 ## Funcionalidades
 
@@ -64,7 +64,7 @@ Decisões:
 Requisitos: Android Studio (ou Kiro + Android SDK) e JDK 17+.
 
 ```bash
-git clone <url-deste-repo>
+git clone https://github.com/yhsww/controle-de-gastos-android.git
 cd controle-de-gastos-android
 ./gradlew test            # testes unitários
 ./gradlew assembleDebug   # gera app/build/outputs/apk/debug/app-debug.apk
